@@ -102,5 +102,3 @@ Tracks parking status and vehicle information.
 
 ---
 
-
-
